@@ -4,7 +4,7 @@ ECUForge is an independent Python implementation for automotive embedded firmwar
 
 Evidence-first analysis of automotive embedded firmware builds. First target: TriCore / Infineon AURIX TC3xx with GNU (HighTec, tricore-gcc) and TASKING toolchains.
 
-Status: **0.1.1a1, alpha.** Scored on synthetic fixtures; a reference-firmware fixture is written but not yet built.
+Status: **0.1.1 released, alpha; 0.2 in development.** Both reference firmware builds pass the release gate (see [CHANGELOG.md](CHANGELOG.md)). 0.2 adds the project workspace and Ghidra export; `ghidra apply` is written but not yet run against a real Ghidra.
 
 ## Project provenance boundary
 
